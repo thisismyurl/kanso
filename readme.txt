@@ -16,7 +16,7 @@ Kanso is a simple and intuitive blog block theme designed with a focus on writin
 = 1.0.5 =
 * Add home template for the blog home. 
 * Add archive term name and description blocks to the archive template.
-# Add support for Photoblog pattern to use the first photo in the post.
+* Add support for Photoblog pattern to use the first photo in the post.
 * Fix form inputs not adapting to typography styles.
 * Improve contrast for better accessibility. 
 * Update tested up to.

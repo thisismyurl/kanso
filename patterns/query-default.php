@@ -11,7 +11,7 @@
 
 ?>
 
-<!-- wp:query {"metadata":{"categories":["blog"]}, "query":{"perPage":3,"pages":0,"offset":"0","postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true}} -->
+<!-- wp:query {"metadata":{"categories":["blog"]}, "query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true}} -->
 <div class="wp-block-query">
 	<!-- wp:post-template {"layout":{"type":"default","columnCount":1}} -->
 
