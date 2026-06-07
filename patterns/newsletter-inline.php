@@ -21,7 +21,7 @@
 <h2 class="wp-block-heading has-text-align-center has-large-font-size"><?php echo esc_html__( 'Newsletter Title', 'kanso' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"align":"center"},"fontSize":"medium"} -->
+<!-- wp:paragraph {"align":"center","fontSize":"medium"} -->
 <p class="has-text-align-center has-medium-font-size"><?php echo esc_html__( 'Every two weeks, I\'ll send you what\'s top of my mind, what is shaping up, where WordPress is headed, and how to use the new stuff.', 'kanso' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
